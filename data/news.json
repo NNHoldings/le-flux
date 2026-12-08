@@ -25,11 +25,11 @@
   },
   {
     "type": "news",
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+    "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+    "summary": "Kalshi traders placed a 55% chance that a merger between SpaceX and Tesla will happen before 2028 despite SEC filings showing such talks have terminated.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-    "date": "2026-12-03"
+    "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+    "date": "2026-12-07"
   },
   {
     "type": "news",
@@ -41,10 +41,10 @@
   },
   {
     "type": "news",
-    "title": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
-    "summary": "Les factures d’électricité et de gaz des entreprises britanniques sont parmi les plus élevées au monde. Cela les oblige à reporter des investissements et à licencier du personnel. Certaines songent à la délocalisation.",
+    "title": "La Commission européenne change les règles de fusions et acquisitions pour favoriser l’émergence de « champions mondiaux »",
+    "summary": "Bruxelles a dévoilé, lundi 7 décembre, une refonte de sa politique de la concurrence. La compétitivité des entreprises, leur capacité à innover et la résilience du continent pèseront désormais davantage dans l’examen des concentrations.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/07/la-commission-europeenne-change-les-regles-de-fusions-et-acquisitions-pour-favoriser-l-emergence-de-champions-mondiaux_6819143_3234.html",
     "date": "2026-12-07"
   },
   {
@@ -57,27 +57,35 @@
   },
   {
     "type": "news",
-    "title": "Wall Street est désormais ouverte 23 heures sur 24",
-    "summary": "Dimanche 6 décembre, la principale place boursière des États-Unis a inauguré sa première séance nocturne, de 21 heures à 4 heures du matin. Cette extension horaire devrait avoir pour première conséquence d’affaiblir les places asiatiques, selon “CNBC”.",
+    "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech",
+    "summary": "With the most sophisticated European machinery, China could build its own advanced chips, eliminating the need for Nvidia GPUs. This should give European countries considerable geopolitical and economic leverage, but their enduring dependence on the US security umbrella is preventing them from using it.",
+    "source": "Project Syndicate",
+    "link": "https://www.project-syndicate.org/commentary/us-leads-in-the-ai-race-because-of-hard-power-not-tech-superiority-by-daniel-gros-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "news",
+    "title": "Pour répondre à la colère étudiante, Sébastien Lecornu fait des concessions aux lycéens",
+    "summary": "Accompagné des ministres de l’Éducation nationale et de l’Enseignement supérieur, Sébastien Lecornu a dévoilé, lundi 7 décembre, une batterie de réformes éducatives pour mettre fin à la crise en cours depuis septembre.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/bourse-wall-street-est-desormais-ouvert-23-heures-sur-24_293336",
+    "link": "https://www.courrierinternational.com/article/politique-pour-repondre-a-la-colere-etudiante-sebastien-lecornu-fait-des-concessions-aux-lyceens_293571",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
-    "summary": "Russia 'hates' the UK, Ukraine's President Zelenskyy tells British Prime Minister Andy Burnham in London.",
+    "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+    "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+    "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "EU says it’s ready for Ukraine peace talks, next move must come from Russia",
-    "summary": "BRUSSELS — The European Commission said Monday that Europe was ready to engage in peace negotiations with Russia to end the war in Ukraine — without confirming whether talks would include easing sanctions or the future of Europe’s security architecture.",
+    "title": "Cruise: A driving force in Europe’s blue economy",
+    "summary": "Europe’s maritime strength is about far more than ships and ports. It is about industrial leadership, innovation, energy, tourism and the people and businesses that depend on them. Together, these activities form the backbone and future of Europe’s blue economy.",
     "source": "Politico EU",
-    "link": "https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "date": "2026-12-07"
+    "link": "https://www.politico.eu/sponsored-content/cruise-a-driving-force-in-europes-blue-economy/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
@@ -89,19 +97,19 @@
   },
   {
     "type": "news",
-    "title": "A New York, Wall Street va fonctionner 23 heures sur 24 pour séduire les investisseurs étrangers et concurrencer les Bourses asiatiques",
-    "summary": "La séance numérique est étendue pour mieux attirer des capitaux du monde entier, au risque de créer des variations de prix inattendues, alors que cryptomonnaies et intelligence artificielle poussent les marchés à rester ouverts toute la nuit.",
+    "title": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
+    "summary": "Les factures d’électricité et de gaz des entreprises britanniques sont parmi les plus élevées au monde. Cela les oblige à reporter des investissements et à licencier du personnel. Certaines songent à la délocalisation.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had…",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly.",
     "source": "MIT Technology Review",
-    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-    "date": "2026-12-02"
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "date": "2026-12-07"
   },
   {
     "type": "news",
@@ -118,14 +126,6 @@
     "source": "Ars Technica",
     "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
     "date": "2026-12-05"
-  },
-  {
-    "type": "news",
-    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-    "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 166 # Comments: 49",
-    "source": "Hacker News",
-    "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-    "date": "2026-12-07"
   },
   {
     "type": "news",
@@ -161,27 +161,27 @@
   },
   {
     "type": "news",
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "Point marchés-Wall Street vue dans le désordre avec l'IA, l'Europe hésite",
-    "summary": "Point marchés-Wall Street vue dans le désordre avec l'IA, l'Europe hésite Zonebourse",
+    "title": "Point marchés-Wall Street clôture en baisse, Nvidia pèse une nouvelle fois sur la tech",
+    "summary": "Point marchés-Wall Street clôture en baisse, Nvidia pèse une nouvelle fois sur la tech Zonebourse",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVEtPX0ZHTUNFNTBYMFRUdjN1REs1LUc4UW9uODVxdmQ4TFVpQnM3REVWdzFEc2ZiWUxRYU1BWHFVbHlOTUFCTHVMbGtGZkExVTlvUkM4dVBSbDJMSVBnbW9SbnhNSU0wUmdYVUFyNDZZUTB3LWtyNUhQYzBjVDRoRFJGenBPZTlvdlpYN1lFTWFsOElZSWZ0SkdpcWc2bVU3RUliVVJrSnJpMFFESjlVempydVFpdm8tOUhsWFNjSzhyU0JCN1YwM1BEQ2h6UQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTdDRk12NUxETkh0a2Q4dXRQUmlKQUlWX19iZ2xoUm9CVHBiY2UxSHVBSENOZnVkd1k4UF9aZWtmcUdTdjNWb0VyU253NGVSeVpzV3RoZXBETjh2dzhpZHFVZlhlYnA1RG5iR2N4V2pzSVlEZWd6WllJUnJVM0pWaHlBaUxraXF1N3JLaGZoUk8zZE5zME5yTHkxckFiRGhuTjI0NWctTzdmYVMyUmhlMk5RNXVNZUY5Yl9lS2VpLWM0eXg2X2daTk9ETFh2YXdQOEF6RUNGYW9WOEpKcm1V?oc=5",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
-    "summary": "Depuis près d’un an, une partie de la guerre contre la Russie se déroule dans un immense réseau de pipelines hérité de l’époque soviétique. Côté ukrainien, certains militaires peuvent y passer plus d’un mois.",
+    "title": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
+    "summary": "Selon un projet de note du ministère de la défense américain, obtenu par le « Wall Street Journal », le Pentagone se prépare à l’éventualité de ne plus soutenir Kiev si le Congrès ne parvient pas à éviter, avant l’échéance de vendredi, une paralysie budgétaire de l’administration fédérale.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
-    "date": "2026-12-07"
+    "link": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
@@ -193,26 +193,34 @@
   },
   {
     "type": "news",
-    "title": "Le documentaire “Naza” commenté par un journaliste gazaoui : “Un professionnalisme du massacre”",
-    "summary": "“Naza”, le film des Israéliens Yuval Abraham et Rachel Szor sur les méthodes employées par Tsahal dans la bande de Gaza, est visible gratuitement depuis ce lundi 7 décembre sur le site du “Guardian”.",
+    "title": "Creative Destruction in Europe Hinges on Europe’s Labor Markets",
+    "summary": "Europe’s fundamental challenge is to reallocate capital and labor toward more productive sectors and activities, because that is the only way to confront looming demographic, geopolitical, and environmental pressures. Denmark's flexicurity model offers important lessons for how to achieve that without sacrificing economic security.",
+    "source": "Project Syndicate",
+    "link": "https://www.project-syndicate.org/commentary/how-europe-can-unleash-creative-disruption-and-maintain-social-welfare-by-philippe-aghion-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "news",
+    "title": "Opération Baleine : l’Ukraine annonce avoir gagné du terrain avec sa nouvelle contre-offensive",
+    "summary": "Les autorités ukrainiennes ont annoncé que l’armée menait depuis dix mois une opération de longue haleine appelée “Baleine”, qui n’avait pas été rendue publique, et se sont félicitées de son succès. Elle aurait permis la reprise de 37 localités et privé l’armée russe de l’initiative sur la ligne de front.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/moyen-orient-le-documentaire-naza-vu-et-commente-par-un-journaliste-gazaoui_275429_1",
+    "link": "https://www.courrierinternational.com/article/guerre-operation-baleine-l-ukraine-annonce-avoir-gagne-du-terrain-avec-sa-nouvelle-contre-offensive_293538",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "China flaunts military hardware in biggest air show",
-    "summary": "China’s biggest air show has taken flight in Zhuhai, showcasing its latest jets and defence technologies.",
+    "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+    "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/china-flaunts-military-hardware-in-biggest-air-show?traffic_source=rss",
-    "date": "2026-12-07"
+    "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
-    "title": "Zelenskyy vows to make Russian ships ‘burn’ if they attack Ukrainian vessels",
-    "summary": "Ukrainian President Volodymyr Zelenskyy said Kyiv would keep hitting Russian military vessels in neutral waters, brushing off warnings from European allies not to widen the war beyond Ukraine and Russia.",
+    "title": "US encryption push unnerves Europe’s cybersecurity apparatus",
+    "summary": "BRUSSELS — Washington’s reported plan to tighten its grip on AI-driven encryption oversight is unsettling European cybersecurity officials and researchers, who fear being forced to rely on U.S. intelligence agencies as the ultimate arbiter of their digital infrastructure security. The U.S.",
     "source": "Politico EU",
-    "link": "https://www.politico.eu/article/vlodymyr-zelenskyy-vows-make-russia-ships-burn-neutral-waters/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "link": "https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
     "date": "2026-12-07"
   },
   {
@@ -225,11 +233,11 @@
   },
   {
     "type": "news",
-    "title": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
-    "summary": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique.",
+    "title": "Investir en Bourse : pourquoi le plan d’épargne en actions attire de plus en plus de Français",
+    "summary": "Grâce à ses avantages fiscaux, le PEA constitue une solution prisée des épargnants pour faire fructifier leur épargne sur les marchés financiers. Fiscalité, frais, choix du courtier : les règles à connaître avant d’ouvrir le vôtre.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
-    "date": "2026-12-06"
+    "link": "https://www.lemonde.fr/argent/article/2026/12/08/investir-en-bourse-pourquoi-le-plan-d-epargne-en-actions-attire-de-plus-en-plus-de-francais_6819390_1657007.html",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
@@ -249,18 +257,10 @@
   },
   {
     "type": "news",
-    "title": "The European Space Agency is seeking its own human spaceflight program",
-    "summary": "The European Space Agency will convene government ministers from its 23 member states in Rome later this month and ask for approval to take the first steps toward developing the continent's first independent human spaceflight program.",
+    "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+    "summary": "In a regulatory filing posted on Monday morning, Tesla disclosed that plans to merge with SpaceX have been abandoned. Approximately two months ago, the pair of publicly traded companies—both led by Elon Musk—established special committees to look at combining their operations.",
     "source": "Ars Technica",
-    "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
-    "date": "2026-12-04"
-  },
-  {
-    "type": "news",
-    "title": "Materia-UI: A Final Fantasy VII UI component library",
-    "summary": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 261 # Comments: 51",
-    "source": "Hacker News",
-    "link": "https://www.materia-ui.com/",
+    "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
     "date": "2026-12-07"
   },
   {
@@ -297,26 +297,26 @@
   },
   {
     "type": "news",
-    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+    "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-    "date": "2026-12-07"
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
-    "title": "La correction du marché de l'IA est une « évolution saine », selon la BRI, l'organe de la banque centrale",
-    "summary": "La correction du marché de l'IA est une « évolution saine », selon la BRI, l'organe de la banque centrale Boursorama",
+    "title": "Point marchés-Wall Street vue dans le désordre avec l'IA, l'Europe hésite",
+    "summary": "Point marchés-Wall Street vue dans le désordre avec l'IA, l'Europe hésite Zonebourse",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnFNZk9BVkQxQVdOX0JGX3BOZ3RXb2JIeTFGZVgtRTItSHNkQlM3NUs0dkxtTW1GbkE2ek52dXB0UXpWZVpxcFdMdWxXSHdxRnlFdGZmbjFtOHJUekRxaGY4MnB3cVVNSmhDanZLbnBIczBQRTd3X2FqWlk1T3pERm11NDV0N1pJcVF6WV9pM0ZsU3lSaGxFeTFfTDZDN0RqdW9ic0NPeTBEeTdtUHF1UTNHd0swLUVjV2N6NkZTQ0R1ZTJmd1VZbzhDNlNSZDVVUDJtZUNlb05RMG1IWDJFS01BcVplekdMMW9HZmJIRWlLdk5SMDItejNNQm5JQ19mU0xfSXJMSzHSAY4CQVVfeXFMT2JiQVJiXzlXQTg3Z3dpTG80YUQ3SGZVdmgxM3diZjY5TnBLejY0X1p0US1iTGpYdXZOeThUMVJFa3lZZ3FEOGpEdGs4TU1xM0x2cWRnaEt5NlRTcVFfQ0lheWFsc2ZraHVCQ19YWGlKNVljcjM5eE0yNUx0TGthREFaZVhJLUg0ZVJ1Nk5WZ2RVTXZYX3pxejc5WDFUQVYtZlQwZWNweWNvRUxubWRGbXNhQmRkSEpibVVGc3FvMlhPb3BoQk5MYlRwWnEwRVNSaGpUSHZiTEtrbXViNG8xdnpCSFJScDdZTm9OU25rUlVzcHBVc2lhNjlJeE9yZ09hU21oNGNhVndYMVh2cUNR?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVEtPX0ZHTUNFNTBYMFRUdjN1REs1LUc4UW9uODVxdmQ4TFVpQnM3REVWdzFEc2ZiWUxRYU1BWHFVbHlOTUFCTHVMbGtGZkExVTlvUkM4dVBSbDJMSVBnbW9SbnhNSU0wUmdYVUFyNDZZUTB3LWtyNUhQYzBjVDRoRFJGenBPZTlvdlpYN1lFTWFsOElZSWZ0SkdpcWc2bVU3RUliVVJrSnJpMFFESjlVempydVFpdm8tOUhsWFNjSzhyU0JCN1YwM1BEQ2h6UQ?oc=5",
     "date": "2026-12-07"
   },
   {
     "type": "news",
-    "title": "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »",
-    "summary": "Cette nouvelle doctrine s’appliquera à toutes les demandes d’autorisation de fusions et acquisitions notifiées à Bruxelles à compter du 1ᵉʳ janvier 2027. La Commission européenne assure toutefois continuer à protéger la saine concurrence.",
+    "title": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+    "summary": "Les deux entreprises ont annoncé, lundi, avoir mis fin à leurs discussions, faute d’accord sur leur valorisation respective. Leur rapprochement aurait donné naissance à un conglomérat de 3 400 milliards de dollars à Wall Street.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
     "date": "2026-12-07"
   },
   {
@@ -329,27 +329,35 @@
   },
   {
     "type": "news",
-    "title": "En Gambie, Adama Barrow célèbre sa réélection dans les rues de la capitale",
-    "summary": "Adama Barrow, 61 ans, a été élu pour la troisième fois de suite à la tête de la Gambie. Son installation durable au sommet de l’État crée pourtant le malaise, alors que l’intéressé avait promis d’œuvrer pour l’instauration d’une limite du nombre de mandats présidentiels.",
+    "title": "No Quick End to the Nvidia Drama",
+    "summary": "The aftermath of Jensen Huang’s reinstatement as Nvidia CEO could fill an entire book, covering issues like circular financing in the AI industry, the US-China competition, and Donald Trump’s market intervention. In fact, what began as a corporate drama has evolved into a macro stress test for markets and the global economy.",
+    "source": "Project Syndicate",
+    "link": "https://www.project-syndicate.org/commentary/what-does-nvidia-episode-mean-for-ai-and-global-growth-by-mohamed-a-el-erian-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+    "date": "2026-12-07"
+  },
+  {
+    "type": "news",
+    "title": "Le “Roman” de la Nasa, fusion Tesla / SpaceX, Zelensky à Londres et Bolloré giflé",
+    "summary": "Les principales actualités de ces dernières heures vues par la presse internationale.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/video/video-en-gambie-adama-barrow-celebre-sa-reelection-dans-les-rues-de-la-capitale_293344",
-    "date": "2026-12-07"
+    "link": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-le-roman-de-la-nasa-fusion-tesla-spacex-zelensky-a-londres-et-bollore-gifle_293670",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
-    "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-    "summary": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
+    "title": "Australian police arrest citizen accused of spying for China",
+    "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
-    "date": "2026-12-07"
+    "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
-    "title": "Deterrence is built on factory floors — the U.S. and Europe must supercharge it together",
-    "summary": "Andrew Puzder is U.S. ambassador to the EU; Matthew G. Whitaker is U.S. ambassador to NATO; Michael P. Duffey is U.S. under secretary of war for acquisition and sustainment. Global demand for American and European weapons is surging, and our production lines are racing to keep up.",
+    "title": "What the far right’s rise means for Europe",
+    "summary": "POLITICO 28 What the far right’s rise means for Europe A preview of our POLITICO 28 power ranking spotlights the figures driving Europe’s political shift to the right. By KATHRYN CARLSON Illustration and portraits by Robert Carter for POLITICO The political firewall that mainstream European parties erected to keep the far right out of power is shattering.",
     "source": "Politico EU",
-    "link": "https://www.politico.eu/article/deterrence-factory-floors-usa-europe-supercharge-together/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "date": "2026-12-07"
+    "link": "https://www.politico.eu/article/far-right-europe-germany-spain-italy-france/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
@@ -361,11 +369,11 @@
   },
   {
     "type": "news",
-    "title": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
-    "summary": "Les industriels utilisent massivement l’intelligence artificielle à toutes les étapes de la recherche et développement, dans l’objectif de réduire les délais de mise au point de nouveaux traitements. Mais ils n’adhèrent pas aux prédictions exaltées des ténors de cette technologie.",
+    "title": "Nucléaire : la Commission européenne entend valider l’aide de l’Etat français à EDF pour six réacteurs EPR2",
+    "summary": "Jamais Bruxelles n’avait autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
-    "date": "2026-12-07"
+    "link": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
+    "date": "2026-12-08"
   },
   {
     "type": "news",
@@ -374,13 +382,5 @@
     "source": "MIT Technology Review",
     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
     "date": "2026-12-07"
-  },
-  {
-    "type": "news",
-    "title": "AI Is Thriving at Capital One",
-    "summary": "Eliot Wyatt/Ikon Images If one were making a list of the companies that have most exploited the potential of data, analytics, and artificial intelligence in the 21st century, Capital One would probably be at or near the top.",
-    "source": "MIT Sloan Review",
-    "link": "https://sloanreview.mit.edu/article/ai-is-thriving-at-capital-one/",
-    "date": "2026-10-28"
   }
 ]
