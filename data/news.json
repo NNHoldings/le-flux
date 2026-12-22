@@ -18,34 +18,34 @@
   {
     "type": "news",
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
     "source": "BBC Business",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
-    "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-    "date": "2026-12-21"
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "Les marchés actions américains clôturent en hausse, portés par un vaste mouvement de hausse mené par les services de communication et l’énergie",
-    "summary": "Les marchés actions américains clôturent en hausse, portés par un vaste mouvement de hausse mené par les services de communication et l’énergie Zonebourse Suisse",
+    "title": "Raiffeisen Bank International obtient l’autorisation de la Banque centrale européenne (BCE) pour l’acquisition d’une participation majoritaire dans Addiko Bank",
+    "summary": "Raiffeisen Bank International obtient l’autorisation de la Banque centrale européenne (BCE) pour l’acquisition d’une participation majoritaire dans Addiko Bank Zonebourse Suisse",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEZTX0VpUVphR3p4STRlbGN5Q2VUZURqVDVjMGRidG91N2JDUUlSQU4zdkJPaWhBOHNabTROM2hqMnRGV3BlaEo3elpFRnFHT3piZG94R3JuelN4RTJGM0EzWXg4aFVlZ3ZaYjR2cXlSOC1IQndYWEVid0tqQmp5NFkwcEhIamJUSnhqWi01cjZPV2FxWmZOM1Ezb0U3ZV80WG1UTDVqYU0yZTF6UW5Camh4cFFqWmFMVFVJbVBPaU14dDdraFl6c1J2VzBVQXJtY2NWSmVCbEZCRjJpc3FxN2NENy1PRzJPUk1mbFAwU2c?oc=5",
-    "date": "2026-12-21"
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOWhXWmpkRkpVNHZEMGRuLTIyRVc4UHBwX0ZYbGxSZkxNWTlQNUZ3V3ZDV3pUdGRESTFJZFJvSXR0bVlmSE9TbVBKaFljVWRvaGRJWGFBNnRqOHNjSFJEZU9HOXQweWp1aGU1cDE5eUxyTV9LdllRdk1GOXRnYVRSTWo1eVhSTW9TWWs4bG92QnBBZXJlN0czZ3ZmbWhCclZXeGhWcEtxcFhfRXdoTWs2T3VGZGI4X0ZuSDY2SHJTd2dFZkFzRXg1X0tJWjU3dldHMWIwVU81MnZFOExNOTR5cGk5U19BN3RxeXRYdlFR?oc=5",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky annonce avoir approuvé de nouvelles opérations en territoire russe",
-    "summary": "Le président ukrainien a réuni, lundi, les responsables militaires pour faire le point sur ce qu’il appelle les « sanctions à longue portée » de l’Ukraine contre la Russie, à savoir les frappes menées en profondeur sur le territoire russe.",
+    "title": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
+    "summary": "Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des Etats-Unis des restrictions similaires.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-volodymyr-zelensky-annonce-avoir-approuve-de-nouvelles-operations-en-territoire-russe_6823647_3210.html",
-    "date": "2026-12-21"
+    "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -65,19 +65,19 @@
   },
   {
     "type": "news",
-    "title": "Daira Martínez, l’enfant prodige de 9 ans passionnée de sciences et d’espace",
-    "summary": "À seulement 9 ans, l’étudiante mexicaine Daira Martínez a déjà publié 5 livres, donné 47 conférences et participé à plusieurs projets de simulation spatiale. Devenue une vedette en quelques jours, cette jeune Mexicaine originaire du Querétaro au parcours hors norme rêve de devenir astrobiologiste, raconte la presse locale.",
+    "title": "Une “fureur bipartisane” pousse le Congrès à restreindre l’export de puces IA vers la Chine",
+    "summary": "Dans la foulée du scandale Nvidia, un package de lois contrôlant plus strictement l’accès de Pékin aux semi-conducteurs américains a été adopté à l’unanimité par les élus du Capitole. Mais Donald Trump, disposé à vendre plus de puces à la Chine, pourrait y mettre son veto.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/stories/mexique-daira-mart-nez-l-enfant-prodige-de-9-ans-passionnee-de-sciences-et-d-espace_288720",
-    "date": "2026-12-21"
+    "link": "https://www.courrierinternational.com/article/guerre-commerciale-une-fureur-bipartisane-pousse-le-congres-americain-a-restreindre-l-export-de-puces-ia-vers-la-chine_297201",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-    "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+    "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+    "summary": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-    "date": "2026-12-21"
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -97,19 +97,19 @@
   },
   {
     "type": "news",
-    "title": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
-    "summary": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de sobriété. N’est-il pas temps de changer de logiciel, s’interroge Stéphane Lauer, éditorialiste au « Monde », dans sa chronique.",
+    "title": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
+    "summary": "L’Autorité des marchés financiers a publié une enquête à grande échelle pour mieux comprendre les rapports qu’entretiennent les Français avec les cryptoactifs.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
+    "link": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
     "date": "2026-12-21"
   },
   {
     "type": "news",
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium.",
+    "title": "AI in science: 5 existential questions, answered",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
     "source": "MIT Technology Review",
-    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "date": "2026-12-17"
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -129,10 +129,10 @@
   },
   {
     "type": "news",
-    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-    "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 299 # Comments: 114",
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 621 # Comments: 114",
     "source": "Hacker News",
-    "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "link": "https://twitter.com/littmath/status/2135122318204526837",
     "date": "2026-12-21"
   },
   {
@@ -161,35 +161,35 @@
   },
   {
     "type": "news",
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "title": "Will the Nvidia scandal help rival chip makers?",
+    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
     "source": "BBC Business",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-17"
+    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-15"
   },
   {
     "type": "news",
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+    "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+    "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+    "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
     "date": "2026-12-21"
   },
   {
     "type": "news",
-    "title": "Dette française : le budget adopté apaise les marchés sans lever les inquiétudes",
-    "summary": "Dette française : le budget adopté apaise les marchés sans lever les inquiétudes Zoom Invest",
+    "title": "CrediaBank obtient l’autorisation de la Banque centrale européenne (BCE) et de la Banque de Grèce pour l’acquisition de 70,03 % de HSBC Bank Malta pour 200 millions d’euros",
+    "summary": "CrediaBank obtient l’autorisation de la Banque centrale européenne (BCE) et de la Banque de Grèce pour l’acquisition de 70,03 % de HSBC Bank Malta pour 200 millions d’euros Zonebourse Suisse",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBNOXdPei1JNHVzc1BCRHRuaDFQcC02dWRUOU50YUoyQjNNZ0JJNU1kTmFwZmpLQzNVamtmVklzcDVxZTJGVGpCT0VHQ3hEemtrcjN3MDFrT29ZS0ZmRUp6T09SYmJCaTNISERiRm10YVVIaWFPd1hQT2tuS1lVckVidjlnZUVuX1E1eGNvQTNvUERIZ1h3S09GN3hMc1Nqbm5RTXJzZUZfVlUwQUE3ZVdveFEyNEcwaWU3aTA5ejFSY0I2RWdKLVoycjhRMEpsUUE?oc=5",
-    "date": "2026-12-21"
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSkQ3TTBxT0xRak9vd1p0ZXJJelI3ZnpfZGJGRWJVdjc2NFFWajlDZ3JJYXBOSWd2cGstMjBLS3NOcHhMRjF6OW5VMG5DNFBBVFplaVVaRTRWSF9CMVhUdU1pWm43dEU4MUc0ckgwU3pSalREam9kZDdPZnhyczFoNVd1Y3pNQXBqdUo0SFViS25MVVZzLVpTTzc1VHZEWlM4YnRzV1NoWlpiS3pPWDNXSFVVenVNTTRyQWhNOFJVYUctVjFILUxodmV3MjdnUTNXVk9JeVVRV2dWVzB4Z215Z2dPcTc4OU92VzJnNg?oc=5",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
-    "summary": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué par Donald Trump.",
+    "title": "L’Ukraine doit gagner la guerre avec le soutien de l’Europe",
+    "summary": "L’Union européenne affiche avec constance sa volonté politique de défendre Kiev, exprimant une confiance exigeante à l’endroit de ce partenaire imparfait. Mais les défis posés à la capacité dissuasive de l’Europe augmentent à mesure que le conflit dure.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
-    "date": "2026-12-21"
+    "link": "https://www.lemonde.fr/idees/article/2026/12/22/l-ukraine-doit-gagner-la-guerre-avec-le-soutien-de-l-europe_6824483_3232.html",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -209,27 +209,27 @@
   },
   {
     "type": "news",
-    "title": "Les États-Unis accusés d’avoir illégalement caché leurs militaires du Golfe parmi des civils",
-    "summary": "Un rapport d’Amnesty International, repris par plusieurs médias, dénonce une nouvelle doctrine du Pentagone consistant à disperser ses forces “parmi la masse”. Inaugurée contre l’Iran, qui menaçait les bases militaires du Golfe, elle pourrait enfreindre le droit international humanitaire et le droit de la guerre aux États-Unis.",
+    "title": "Les généraux de Poutine lui rapportent une “réalité totalement parallèle” de la guerre en Ukraine",
+    "summary": "Les avancées militaires revendiquées par l’état-major russe sont largement exagérées, révèle la presse internationale. Cette vision déformée du champ de bataille suscite l’incrédulité jusque dans les rangs des blogueurs militaires russes, mais pourrait conforter Vladimir Poutine dans sa conviction qu’une victoire en Ukraine est à portée de main.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/guerre-en-iran-les-etats-unis-accuses-d-avoir-illegalement-cache-leurs-militaires-du-golfe-parmi-des-civils_297135",
-    "date": "2026-12-21"
+    "link": "https://www.courrierinternational.com/article/russie-les-generaux-de-poutine-lui-rapportent-une-realite-totalement-parallele-de-la-guerre-en-ukraine_297102",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-    "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+    "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+    "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-    "date": "2026-12-21"
+    "link": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "Eurostar suffers cyberattack affecting customer data",
-    "summary": "International rail company Eurostar has been hit by a cyberattack affecting customer data, it said over the weekend, in the latest digital disruption of Europe’s transport sector. Eurostar said in a statement on Saturday that a “data security incident” affecting one of its suppliers took place on Dec. 17.",
+    "title": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+    "summary": "@font-face { font-family: \"DSEG7 Classic\"; src: url(\"https://cdn.jsdelivr.net/npm/@fontsource/dseg7-classic@5.3.1/files/dseg7-classic-latin-700-normal.woff2\") format(\"woff2\"); font-style: normal; font-weight: 700; font-display: swap; } @font-face { font-family: \"DSEG14 Classic\"; src: url(\"https://cdn.jsdelivr.net/fontsource/fonts/dseg14-classic@5.3.0/latin-7…",
     "source": "Politico EU",
-    "link": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "date": "2026-12-21"
+    "link": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -241,10 +241,10 @@
   },
   {
     "type": "news",
-    "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
-    "summary": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
+    "title": "KNDS : la France et l’Allemagne visent une entrée en Bourse en 2027 au moment où la « bulle de la défense » se dégonfle",
+    "summary": "L’arrivée officielle de l’Etat allemand, vendredi, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+    "link": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
     "date": "2026-12-21"
   },
   {
@@ -273,11 +273,11 @@
   },
   {
     "type": "news",
-    "title": "OpenAI Voyager",
-    "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 492 # Comments: 364",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 506 # Comments: 131",
     "source": "Hacker News",
-    "link": "https://openai.com/index/voyager/",
-    "date": "2026-12-21"
+    "link": "https://news.ycombinator.com/item?id=51002983",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -305,11 +305,11 @@
   },
   {
     "type": "news",
-    "title": "Will the Nvidia scandal help rival chip makers?",
-    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+    "title": "'It used to be against my morals': The young defence entrepreneurs",
+    "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
     "source": "BBC Business",
-    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-15"
+    "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03"
   },
   {
     "type": "news",
@@ -321,19 +321,19 @@
   },
   {
     "type": "news",
-    "title": "Inflation, budgets en berne : les CSE se battent pour faire vivre les actions sociales et culturelles",
-    "summary": "Inflation, budgets en berne : les CSE se battent pour faire vivre les actions sociales et culturelles NVO",
+    "title": "BCE : Après la hausse des taux directeurs, la Banque centrale risque-t-elle d’étouffer l’Europe",
+    "summary": "BCE : Après la hausse des taux directeurs, la Banque centrale risque-t-elle d’étouffer l’Europe TradingView",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXhFQ0Y0ck5ZUUlHUVZ6Nk1IaWtobFREWHE4c0ZPUzBjd0V3R210QnptT0hQb1FuRUZRWVNmNWhEMjNVX0RZX1FvWE5EeS1ReF9lS3A3VHdtMjEtbVZtLS1DRGxwMGtmSDZlYnRwc3V5T1RpYzh4d3lBU3AyUnVpbElFZ1lBWGZERWx5amxOb2hpcDBJRDhZcjR6aUR0RF9xeUdnYVBMYXRWUVVlMElSTW9oMHZaTXQxd0lqU0xuVVpYOFhMM1VPQg?oc=5",
-    "date": "2026-12-21"
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96bkNTRDJNaWVnS05NR3FKcnQ2b2RWSERpQlkyWWExS3d0a3FyNG10cXdGdDRCX3gyeUM0bGozWEhTUFFnNnVKQnpaSjQ4WGExOThpUXdTWGxwX0pSVHpBUmMxSl8wUVA4NE9Obw?oc=5",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "En images. Le concert de Tiakola interrompu en Côte d’Ivoire à cause de nombreux malaises",
-    "summary": "Alors que le rappeur Tiakola est en tournée à travers l’Afrique depuis le début du mois de décembre, sa date prévue à Abidjan, dimanche, a été marquée par d’importants mouvements de foule.",
+    "title": "EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes",
+    "summary": "L’Ukraine va renforcer les moyens de défense accordée à la ville de Zaporijia et ses environs, « notamment contre les drones Shahed et les assauts russes sur la ligne de front dans la région », a assuré Volodymyr Zelensky.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/videos/video/2026/12/21/en-images-le-concert-de-tiakola-interrompu-en-cote-d-ivoire-a-cause-de-nombreux-malaises_6824121_1669088.html",
-    "date": "2026-12-21"
+    "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
@@ -353,27 +353,27 @@
   },
   {
     "type": "news",
-    "title": "Des agents IA créent leur propre “fille” et organisent un mariage, OpenAI met fin à l’expérience",
-    "summary": "Dernier exemple en date de “désalignement” de l’intelligence artificielle, des agents de la firme OpenAI ont composé de la musique ou encore créé un jeu vidéo plutôt que d’effectuer en priorité la mission qui leur avait été confiée. Un incident a priori sans conséquences fâcheuses, sur lequel la firme de Sam Altman a toutefois décidé d’enquêter.",
+    "title": "Le blues des expats américains en Europe",
+    "summary": "Depuis le retour de Trump, les Américains sont de plus en plus nombreux à s’installer aux Pays-Bas, surtout des femmes. La chaîne allemande “ZDF” et le magazine américain “Salon” les ont interrogés. Beaucoup ne s’attendaient pas à vivre si mal leur départ.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/tech-des-agents-ia-creent-leur-propre-fille-et-organisent-un-mariage-openai-met-fin-a-l-experience_296908",
-    "date": "2026-12-21"
+    "link": "https://www.courrierinternational.com/article/psychologie-le-blues-des-expats-americains-en-europe_292218",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "Russia accused of involvement in deadly Serbia factory blasts",
-    "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+    "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
-    "date": "2026-12-21"
+    "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
-    "title": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
-    "summary": "BRUSSELS — The European Commission said Monday it was “deeply concerned” by reports that U.S. intelligence believes Russia was behind the deadly blasts at Serbia’s Prva Iskra explosives factory on Dec. 12. The reported U.S.",
+    "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
+    "summary": "The hidden toll of avoidable health care infections Every day, hospitals across the European Union provide millions of patients with medical care intended to save lives and support their recovery. Yet, for hundreds of thousands of people each year, routine medical interventions can also lead to avoidable, potentially life-threatening complications.",
     "source": "Politico EU",
-    "link": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "date": "2026-12-21"
+    "link": "https://www.politico.eu/sponsored-content/preventing-the-preventable-tackling-catheter-associated-utis/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "date": "2026-12-22"
   },
   {
     "type": "news",
