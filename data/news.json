@@ -25,19 +25,27 @@
   },
   {
     "type": "news",
-    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-    "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-    "date": "2026-12-24"
+    "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "date": "2026-12-26"
   },
   {
     "type": "news",
-    "title": "La guerre en Ukraine à travers les lettres d’Olga et de Sasha : « Pour 2027, j’ai souhaité à tous mes étudiants qu’on puisse enfin enlever le “t” du mot “trêve” et voir ce rêve se réaliser »",
-    "summary": "Olga et Sasha Kurovska sont deux sœurs ukrainiennes. L’une vit à Paris, l’autre à Kiev. Tandis que Sasha s’efforce de préserver la magie de Noël pour son petit garçon, Olga, à défaut de pouvoir être près des siens en Ukraine, leur a demandé de lui raconter comment ils allaient passer les fêtes de fin d’année.",
+    "title": "Point marchés-L'Europe vue en hausse légère avant les \"minutes\" de la Fed",
+    "summary": "Point marchés-L'Europe vue en hausse légère avant les \"minutes\" de la Fed Zonebourse Suisse",
+    "source": "Google Actualités — Éco",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWJQNUk2cW1HRVh2Vl9XekVIQmJIRkhxYUJZR1VTUjUxTlRtUDNUeGI4cWVmMkJLZk9xMGRHcDdYTDloWnRqZmZEendnaG5abE5GY3dYc1JxU1gxclhkR1FkWEtzM21DVGdzSHhTRE85QmNWckItVUJ3VTRNU1FzcHZha2lSVU0ydVp6cWhnRkJUeFJpcVJ1Z1lSRFI3VlpnWkRsTk5yd29ubTJ5X04yN01KUndmZVN2U0J5MDNqazc4U0VURXNLRHVRRQ?oc=5",
+    "date": "2026-12-30"
+  },
+  {
+    "type": "news",
+    "title": "EN DIRECT, guerre en Ukraine : la Russie a envoyé plus de 50 missiles, dont 15 missiles balistiques, annonce Volodymyr Zelensky",
+    "summary": "Le président ukrainien a fait état, mercredi, de 15 missiles balistiques lancés par la Russie sur le territoire depuis mardi soir à 18 heures, mais aussi « jusqu’à 40 missiles de croisière et environ 350 drones d’attaque, pour la plupart à réaction », a-t-il décrit dans un communiqué, dans lequel il dit aussi redouter de nouveaux tirs de missiles.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/29/la-guerre-en-ukraine-a-travers-les-lettres-d-olga-et-de-sasha-pour-2027-j-ai-souhaite-a-tous-mes-etudiants-qu-on-puisse-enfin-enlever-le-t-du-mot-treve-et-voir-ce-reve-se-realiser_6826259_4500055.html",
-    "date": "2026-12-29"
+    "link": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -57,19 +65,19 @@
   },
   {
     "type": "news",
-    "title": "En frappant Cuba, dénonce l’Iran, Trump cherche à effacer sa “lourde défaite” au Moyen-Orient",
-    "summary": "Téhéran a condamné les frappes américaines sur Cuba, dont l’Iran est un allié. Une attaque considérée comme une tentative de faire oublier l’échec de la campagne militaire lancée en début d’année par Donald Trump contre la République islamique.",
+    "title": "De l’Ukraine à l’Afrique, la tournée du Père Noël russe missionné par le Kremlin",
+    "summary": "Le “Grand-Père Gel”, personnage incontournable des fêtes de fin d’année en Russie, vient d’effectuer sa première tournée africaine, sans oublier de rendre visite aux militaires russes de l’Africa Corps. Le média indépendant russe “Meduza” revient sur la manière dont cette figure populaire a été progressivement enrôlée dans la propagande du Kremlin.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/vu-de-teheran-en-frappant-cuba-denonce-l-iran-trump-cherche-a-effacer-sa-lourde-defaite-au-moyen-orient_298802",
-    "date": "2026-12-29"
+    "link": "https://www.courrierinternational.com/article/geopolitique-de-l-ukraine-a-l-afrique-la-tournee-du-pere-noel-russe-missionne-par-le-kremlin_298792",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "Finland boosts air defences after shooting down Russian missile",
-    "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+    "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+    "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-    "date": "2026-12-29"
+    "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -89,11 +97,11 @@
   },
   {
     "type": "news",
-    "title": "The Download: Science’s existential AI crisis and the right to know",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers.",
+    "title": "Here are the climate highs and lows of 2026",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.But 2026 was a particularly whiplash-inducing year.",
     "source": "MIT Technology Review",
-    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-    "date": "2026-12-23"
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -113,10 +121,10 @@
   },
   {
     "type": "news",
-    "title": "Europe's Electricity, Live",
-    "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 476 # Comments: 199",
+    "title": "The next wave of software innovation will come from removing layers",
+    "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 305 # Comments: 188",
     "source": "Hacker News",
-    "link": "https://380kv.eu/",
+    "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
     "date": "2026-12-29"
   },
   {
@@ -153,19 +161,27 @@
   },
   {
     "type": "news",
-    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-    "date": "2026-12-26"
+    "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
-    "summary": "Ces répits « devaient non seulement constituer un geste humanitaire, mais devaient également être considérés comme un point de départ concret vers une désescalade. Malheureusement, la Russie a agi à l’inverse », regrette le porte-parole de la Commission européenne chargé des affaires étrangères et de la politique de sécurité",
+    "title": "La Bourse bulgare surclasse Wall Street, l'Europe brille en 2026",
+    "summary": "La Bourse bulgare surclasse Wall Street, l'Europe brille en 2026 Yahoo Finance France",
+    "source": "Google Actualités — Éco",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmZmU2N6SjRCTEVscUkzWVpTNWRsZ0pPeE81TVk0NnpESFUxcnhuSDRqY3dWOUFmOXl2WnhjRmlScTdCWnYwYVp5eEhvbzdEM3JBM3h5OGJ0ZXJ4RS1hMkFMZ3ZoTlUzZTNqcFFCbFkwUWlmS0g3RlFmdGdjVllTaU9rbzRMaWMyeDV2VEJ3UmdabGMtRnc?oc=5",
+    "date": "2026-12-30"
+  },
+  {
+    "type": "news",
+    "title": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+    "summary": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html",
-    "date": "2026-12-29"
+    "link": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -185,19 +201,19 @@
   },
   {
     "type": "news",
-    "title": "“Tumultueuse” en France, l’année s’achève enfin : mais 2027 sera-t-elle meilleure ?",
-    "summary": "Entre mauvais résultats économiques, forte mobilisation sociale, et paralysie politique durable, l’année écoulée aura été très difficile pour la France, estiment plusieurs titres de la presse internationale. Problème : avec l’élection présidentielle qui se profile, l’année 2027 paraît encore plus menaçante.",
+    "title": "Gemini, l’IA de Google, victime d’une cyberattaque",
+    "summary": "Google a révélé qu’un “intrus” avait “exfiltré” des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, ses deux derniers modèles d’intelligence artificielle. L’incident constitue l’un des premiers cas connus d’accès au code d’un modèle développé par une grande entreprise de la tech, souligne “The Wall Street Journal”.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/vu-de-l-etranger-tumultueuse-en-france-l-annee-s-acheve-enfin-mais-2027-sera-t-elle-meilleure_298786",
-    "date": "2026-12-29"
+    "link": "https://www.courrierinternational.com/article/tech-gemini-l-ia-de-google-victime-d-une-cyberattaque_298927",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "Russian attack on Ukraine kills three people",
-    "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+    "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+    "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-    "date": "2026-12-29"
+    "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -209,11 +225,11 @@
   },
   {
     "type": "news",
-    "title": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
-    "summary": "Derrière l’échec des négociations sur la préférence européenne et l’avenir du moteur thermique dans l’automobile se pose une question cruciale pour l’UE : quelle industrie les Européens veulent-ils pour demain ?, explique dans sa chronique Stéphane Lauer, éditorialiste au « Monde ».",
+    "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+    "summary": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
-    "date": "2026-12-28"
+    "link": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
+    "date": "2026-12-29"
   },
   {
     "type": "news",
@@ -241,10 +257,10 @@
   },
   {
     "type": "news",
-    "title": "Unauthorized exfiltration from a testing environment",
-    "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa...https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1401 # Comments: 727",
+    "title": "Europe's Electricity, Live",
+    "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 785 # Comments: 352",
     "source": "Hacker News",
-    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "link": "https://380kv.eu/",
     "date": "2026-12-29"
   },
   {
@@ -281,19 +297,27 @@
   },
   {
     "type": "news",
-    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
     "source": "CNBC",
-    "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-    "date": "2026-12-29"
+    "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "En Israël, les ambitions militaires du nouveau gouvernement se heurtent aux exigences budgétaires",
-    "summary": "Après trois années de guerre, le nouvel exécutif entend encore accroître ses dépenses militaires, tout en honorant les engagements financiers pris envers ses partenaires de coalition. L’adoption du budget, dont dépend la survie du gouvernement, s’annonce périlleuse.",
+    "title": "Cuba : GAESA, cet empire économique contrôlé par les militaires dans le viseur des États-Unis",
+    "summary": "Cuba : GAESA, cet empire économique contrôlé par les militaires dans le viseur des États-Unis Europe 1",
+    "source": "Google Actualités — Éco",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdXktNktpVVhOT294OFFnOTRCTGVaODl0YVp2V3RVZnh2YzV5a3FMb3JhUVdfRjhydmw3TTBiZjdodzQ1Tk9pOVpZa21rTGF5RzhuRkQwMldaS29HMFJrczZpUFJkMEwxdFpBVkpsOHZqNWV6aExCQWdlMF9WbzBEWG1CbEZmVjFDUDVhY01DLUxCY011NmxxZzZOX2VxdWdFdWJ6WFJmM1hmbkRnQlh6a21rRV9mOWcwejNVQjVYaXBjTU1vcGgyV2ZoQ191UkdT?oc=5",
+    "date": "2026-12-30"
+  },
+  {
+    "type": "news",
+    "title": "L’Arménie choisit le groupe français Egis pour concevoir la « Trump Route », un couloir commercial prévu pour contourner la Russie et l’Iran",
+    "summary": "Soutenue par Washington, cette voie vise également à relier l’Azerbaïdjan à son enclave du Nakhitchevan, ce qu’Erevan avait longtemps refusé mais accepte depuis la signature d’un accord avec Bakou.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/article/2026/12/29/en-israel-les-ambitions-militaires-du-nouveau-gouvernement-se-heurtent-aux-exigences-budgetaires_6826281_3210.html",
-    "date": "2026-12-29"
+    "link": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -313,35 +337,35 @@
   },
   {
     "type": "news",
-    "title": "Le dilemme d’un exilé cubain, entre rejet d’une invasion américaine et inquiétude pour ses proches",
-    "summary": "Le cinéaste et écrivain cubain exilé à Madrid Carlos D. Lechuga a vécu dans l’angoisse l’attaque menée par les États-Unis sur La Havane, où réside sa mère. Dans cette tribune publiée par le quotidien espagnol “El País”, ce pacifiste de gauche, comme il se définit lui-même, raconte ses sentiments mêlés de crainte mais aussi d’espoir.",
+    "title": "Les “lunettes de pervers”, l’innovation dont on n’avait pas besoin",
+    "summary": "C’est à la sensation d’être constamment épié sans notre consentement que Kylie Jenner doit sa dernière polémique. L’influenceuse américaine a collaboré avec Meta pour la sortie de ses lunettes connectées, comprendre des lunettes boostées à l’IA et capables de filmer discrètement pour la modique somme de 419 euros. Sauf que, auprès du public, ça ne passe pas.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/temoignage-le-dilemme-d-un-exile-cubain-entre-rejet-d-une-invasion-americaine-et-inquietude-pour-ses-proches_298587",
-    "date": "2026-12-29"
+    "link": "https://www.courrierinternational.com/stories/video-les-lunettes-de-pervers-l-innovation-dont-on-n-avait-pas-besoin_251926_2",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-    "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
+    "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+    "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-    "date": "2026-12-29"
+    "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "Le pape Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-    "summary": "Le pape Léon XIV a prié pour les victimes civiles à Gaza, au Soudan, en Ukraine et dans les conflits à travers le monde lors de sa traditionnelle bénédiction de Noël vendredi 25 décembre, appelant à mettre fin aux «ténèbres de l'humanité».",
+    "title": "Économie mondiale: «Ce serait une erreur d'attendre la fin du mandat de Trump en espérant retrouver le monde d'avant»",
+    "summary": "À deux jours de la bascule vers 2027, retour sur les bouleversements qui ont touché l'économie mondiale cette année, les gagnants et perdants, s'il y en a, et les secteurs qui ont décollé en 2026. Karine Van der Straeten, économiste, directrice de recherche au CNRS et directrice générale de la Fondation Jean-Jacques Laffont – TSE, est l'invitée de RFI.",
     "source": "RFI Monde",
-    "link": "https://www.rfi.fr/fr/monde/20261225-le-pape-l%C3%A9on-xiv-prie-pour-gaza-l-ukraine-et-le-soudan-lors-de-sa-b%C3%A9n%C3%A9diction-de-no%C3%ABl",
-    "date": "2026-12-25"
+    "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261230-%C3%A9conomie-mondiale-ce-serait-une-erreur-d-attendre-la-fin-du-mandat-de-trump-en-esp%C3%A9rant-retrouver-le-monde-d-avant",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
-    "title": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-    "summary": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles. Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
+    "title": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
+    "summary": "La contrepartie la plus juste à l’acceptation de l’économie de marché passe par un partage des ressources et des richesses qui donne également leur chance aux moins nantis, rappelle le spécialiste de protection sociale et de fiscalité, dans une tribune au « Monde ».",
     "source": "Le Monde Éco",
-    "link": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
-    "date": "2026-12-28"
+    "link": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -358,29 +382,5 @@
     "source": "MIT Sloan Review",
     "link": "https://sloanreview.mit.edu/article/ai-is-thriving-at-capital-one/",
     "date": "2026-10-28"
-  },
-  {
-    "type": "news",
-    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "summary": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like \"putting treacle rather than oil into a machine.\" Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than jud…",
-    "source": "Ars Technica",
-    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-    "date": "2026-12-23"
-  },
-  {
-    "type": "news",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 384 # Comments: 108",
-    "source": "Hacker News",
-    "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-    "date": "2026-12-29"
-  },
-  {
-    "type": "news",
-    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-    "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-yA trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
-    "source": "Nature",
-    "link": "https://www.nature.com/articles/d41586-026-04180-y",
-    "date": "2026-12-23"
   }
 ]
