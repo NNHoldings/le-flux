@@ -65,18 +65,18 @@
   },
   {
     "type": "news",
-    "title": "L’Amérique latine aussi se lance dans la course à l’espace",
-    "summary": "Jusque-là pris en étau entre les intérêts américains et chinois, les pays du sous-continent développent de nombreux projets, des bases de lancement aux stations d’observation, afin de profiter des atouts naturels dont ils disposent, souligne la revue “Americas Quarterly”.",
+    "title": "Pourquoi l’IA mise sur l’esthétique du mignon",
+    "summary": "Grok chez SpaceXSI, Jolly chez Meta, Dots chez OpenAI, Lil Finder Guy chez Apple, Mico chez Microsoft… Les services d’intelligence artificielle des Big Tech ont tous la leur : une petite mascotte mignonne.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/long-format/analyse-l-amerique-latine-aussi-se-lance-dans-la-course-a-l-espace_284872",
+    "link": "https://www.courrierinternational.com/stories/tech-pourquoi-l-ia-mise-sur-l-esthetique-du-mignon_298356",
     "date": "2027-01-01"
   },
   {
     "type": "news",
-    "title": "Putin hails war effort as Russians wish for peace",
-    "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+    "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+    "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+    "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
     "date": "2027-01-01"
   },
   {
@@ -90,7 +90,7 @@
   {
     "type": "news",
     "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-    "summary": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
+    "summary": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
     "source": "Le Monde Éco",
     "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
     "date": "2027-01-01"
@@ -121,10 +121,10 @@
   },
   {
     "type": "news",
-    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 582 # Comments: 135",
+    "title": "What if the bottleneck is software demand, not supply?",
+    "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 365 # Comments: 379",
     "source": "Hacker News",
-    "link": "https://github.com/openai/codex/issues/71902",
+    "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
     "date": "2027-01-01"
   },
   {
@@ -169,18 +169,18 @@
   },
   {
     "type": "news",
-    "title": "Les marchés actions américains terminent en baisse sous l’effet de la flambée des cours du pétrole et des tensions commerciales avec la Chine liées à l’interdiction des véhicules",
-    "summary": "Les marchés actions américains terminent en baisse sous l’effet de la flambée des cours du pétrole et des tensions commerciales avec la Chine liées à l’interdiction des véhicules Zonebourse Suisse",
+    "title": "L'IA, les hausses de taux et l'élection présidentielle française façonnent les marchés en 2027",
+    "summary": "L'IA, les hausses de taux et l'élection présidentielle française façonnent les marchés en 2027 Euronews.com",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbkdOcVBPS3pDUUpXT05XVXRMMWtUZDNzT3RXVk1kcWgxVWJubThkNmVZeUJfYUdzVUdEdThVcW1ONFp4andMQm5zWk11b3hzTXVzRXRETTVUbFhwbnpDMEtDdnZnYjU1ZkkwM24wTGpDd0Y4bzBmbm81MmdBeGRKYjNwSlZaaWxQeHR5R0RSUWhiMUd5MHFYOUFwbWlKdWtqd1lzZ1FEVEROd3drR0I0aTA3Q0tQOTRkc05UY2JtN1UyYlZtaTJ1QUVyMmltZ0ltRHRwbGtDSjFIUE8zQjZqcmt3Rzd4UHYyN2t1VGJKUWk?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWtybUVrYkI3eE16OGk0TnpkS3lReUdwTGl2c3U2QzZBYy11bE1mUGVIYXFHTDM0RzFTSGtiUmN6LV9RdWxFLVJ6VkpRSjFTelE5cDJtOXR6TUhEWmJWN3hyd0NiZ1B6eUdkd3M5bldLQVpDYnNPbF9mdTFJc1FJNi1vbUxjNmNsTWJvMGFxUDFNdkx2blZIUTNSY0FBbEFiZGtINE9sdGt2RGRtVVZsRndwMF9LalJDbHMyMHQ4OFdMdUE?oc=5",
     "date": "2026-12-31"
   },
   {
     "type": "news",
-    "title": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
-    "summary": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
+    "title": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique",
+    "summary": "Du Congo à Madagascar, le personnage a sillonné les Maisons russes sur le continent et rencontré les militaires d’Africa Corps. Une opération de séduction à l’égard des soldats, mais aussi des populations de pays africains où Moscou cherche à renforcer son influence.",
     "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+    "link": "https://www.lemonde.fr/afrique/article/2027/01/01/grand-pere-gel-le-pere-noel-russe-fait-pour-la-premiere-fois-une-tournee-en-afrique_6827313_3212.html",
     "date": "2027-01-01"
   },
   {
@@ -201,18 +201,18 @@
   },
   {
     "type": "news",
-    "title": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
-    "summary": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé qu’il n’y avait “rien d’imminent”, mais a jugé que Téhéran “se comportait mal”.",
+    "title": "La remise en cause de l’espace Schengen, un casse-tête pour les habitants de Schengen",
+    "summary": "La commune luxembourgeoise de Schengen, coincée entre l’Allemagne et la France, a donné son nom à l’accord de libre circulation au sein de l’Union européenne. Mais alors que plusieurs États ont rétabli les contrôles aux frontières, la situation tourne au calvaire pour ses habitants, raconte “The Irish Times”.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
+    "link": "https://www.courrierinternational.com/article/reportage-la-remise-en-cause-de-l-espace-schengen-un-casse-tete-pour-les-habitants-de-schengen_286005",
     "date": "2027-01-01"
   },
   {
     "type": "news",
-    "title": "Ukraine reports six civilians killed during new year truce with Russia",
-    "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+    "title": "Cuba relying on China to develop drones, US intel assessment claims",
+    "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+    "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
     "date": "2027-01-01"
   },
   {
@@ -257,10 +257,10 @@
   },
   {
     "type": "news",
-    "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-    "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 268 # Comments: 81",
+    "title": "Chongqing on Cyberpunk 35mm",
+    "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 176 # Comments: 46",
     "source": "Hacker News",
-    "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
     "date": "2027-01-01"
   },
   {
@@ -305,27 +305,27 @@
   },
   {
     "type": "news",
-    "title": "L'IA, les hausses de taux et l'élection présidentielle française façonnent les marchés en 2027",
-    "summary": "L'IA, les hausses de taux et l'élection présidentielle française façonnent les marchés en 2027 Euronews.com",
+    "title": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies",
+    "summary": "Croissance en berne, flambée de l’inflation, explosion de la dette… Le décrochage de l’économie française en 2026 en cinq infographies Le Figaro",
     "source": "Google Actualités — Éco",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWtybUVrYkI3eE16OGk0TnpkS3lReUdwTGl2c3U2QzZBYy11bE1mUGVIYXFHTDM0RzFTSGtiUmN6LV9RdWxFLVJ6VkpRSjFTelE5cDJtOXR6TUhEWmJWN3hyd0NiZ1B6eUdkd3M5bldLQVpDYnNPbF9mdTFJc1FJNi1vbUxjNmNsTWJvMGFxUDFNdkx2blZIUTNSY0FBbEFiZGtINE9sdGt2RGRtVVZsRndwMF9LalJDbHMyMHQ4OFdMdUE?oc=5",
-    "date": "2026-12-31"
-  },
-  {
-    "type": "news",
-    "title": "2027, une année électorale qui pourrait changer radicalement le visage politique de l’Europe",
-    "summary": "Après les élections en Espagne en novembre 2026, sept autres pays de l’Union européenne doivent convoquer leurs citoyens aux urnes en 2027. Sur fond de montée des populismes, de regain des tensions sociales et de marges budgétaires réduites, ces scrutins seront déterminants pour l’avenir du Vieux Continent.",
-    "source": "Le Monde International",
-    "link": "https://www.lemonde.fr/international/article/2027/01/01/2027-une-annee-electorale-qui-pourrait-changer-radicalement-le-visage-politique-de-l-europe_6827279_3210.html",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTXVBaDVvLXd5ZWlnWC04SlVqVnltaXVfZ3JTa3M2d3hpcEprLWIwcVZqQ21IQXNBMzJ6VUtGWXViODg4MWF3cE5WUFJ0UlM0T2RkS0hkc3VMTXUyRDFFZDBTU09YalVRcWJCWVpDSWNGY2d2eE0yblNzcGh4Nml6Nkc5TVlXUldFT2hwb0I0X2VhQld4dXVxMjI0VHNSUXctZHd5b2E3bUNNVjI4SWc4dzJrdjctQlVOX1FTckVSMW83b29Bb19oN0J6a0toV2dLT0R1eFF0WVR4dm41OFhMZmxOUXkzV3NSZ0E0bmtiUlhSTW54SHltcjZsSDFJVjcxb005UzI2MA?oc=5",
     "date": "2027-01-01"
   },
   {
     "type": "news",
-    "title": "Quand le Ghana s'inventait",
-    "summary": "Le 6 mars 1957 marque le jour de l'indépendance officielle du Ghana. Dans un pays qui compte environ cinquante ethnies, le projet d'inspiration socialiste et panafricaniste mené par Kwame Nkrumah passe aussi par la consolidation d'une conscience nationale unifiée, s'appuyant notamment sur le (…) / Ghana, Photographie",
+    "title": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
+    "summary": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
+    "source": "Le Monde International",
+    "link": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html",
+    "date": "2027-01-01"
+  },
+  {
+    "type": "news",
+    "title": "Médias Français, qui possède quoi ?",
+    "summary": "La version 2027 de notre cartographie des médias. / France, Médias, Presse, Audiovisuel - Janvier 2027 / France, Médias, Presse, Audiovisuel",
     "source": "Le Monde Diplomatique",
-    "link": "https://www.monde-diplomatique.fr/2026/12/GUILLEMIN/70263",
-    "date": "2026-12-06"
+    "link": "https://www.monde-diplomatique.fr/2027/01/A/70380",
+    "date": "2026-12-30"
   },
   {
     "type": "news",
@@ -337,18 +337,18 @@
   },
   {
     "type": "news",
-    "title": "La Lituanie prend les rênes de l’UE pour six mois, mais “elle n’a que quelques semaines pour agir”",
-    "summary": "La dernière présidence lituanienne du Conseil de l’Union européenne, en 2013, avait coïncidé avec le gel de l’accord d’association Ukraine-UE, point de départ de la révolution de Maïdan et des tensions avec la Russie. Treize ans plus tard, l’appui à Kiev figure en tête des priorités de Vilnius, au milieu d’un calendrier aussi périlleux que surchargé.",
+    "title": "L’Amérique latine aussi se lance dans la course à l’espace",
+    "summary": "Jusque-là pris en étau entre les intérêts américains et chinois, les pays du sous-continent développent de nombreux projets, des bases de lancement aux stations d’observation, afin de profiter des atouts naturels dont ils disposent, souligne la revue “Americas Quarterly”.",
     "source": "Courrier International",
-    "link": "https://www.courrierinternational.com/article/defi-la-lituanie-prend-les-renes-de-l-ue-pour-six-mois-mais-elle-n-a-que-quelques-semaines-pour-agir_299082",
-    "date": "2026-12-31"
+    "link": "https://www.courrierinternational.com/long-format/analyse-l-amerique-latine-aussi-se-lance-dans-la-course-a-l-espace_284872",
+    "date": "2027-01-01"
   },
   {
     "type": "news",
-    "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-    "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+    "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+    "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
     "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+    "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
     "date": "2027-01-01"
   },
   {
